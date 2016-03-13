@@ -94,3 +94,5 @@ You can provide your custom build system insertions with these directives.
       if (WIN32)
         file(WRITE ${CMAKE_CURRENT_SOURCE_DIR}/include/boost/config/auto_link.hpp "")
       endif() 
+
+Can be used in options too near with `definitions`.
