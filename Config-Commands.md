@@ -61,4 +61,36 @@ When adding version from remote file (archive) often there is a root dir inside 
 
     root_directory: sqlite-amalgamation-3110000 # sqlite3 example
 
-### 
+### exclude_from_build
+
+Sometimes you want to ship a source file, but do not want to include it into build. Maybe it will be conditionally included from config header or whatever.
+
+    exclude_from_build: # from boost.thread
+      - src/pthread/once_atomic.cpp
+
+### options
+
+In `options` you can provide predefined macros for specific configurations.
+`any`, `static` and `shared` are available.
+Inside them you can use `definitions` to provide compile defines. You must write `public` or `private` near each define. `private` is only for current library. `public` define will see all users and the current lib.
+
+    options: # from boost.log
+        any:
+          definitions:
+            public: BOOST_LOG_WITHOUT_EVENT_LOG
+            private: BOOST_LOG_BUILDING_THE_LIB=1
+        shared:
+          definitions:
+            public: BOOST_LOG_DYN_LINK
+            private: BOOST_LOG_DLL
+    
+But try to minimize use of such options.
+
+### pre_sources, post_sources, post_target, post_alias
+
+You can provide your custom build system insertions with these directives.
+
+    post_sources: | # custom step from boost.config
+      if (WIN32)
+        file(WRITE ${CMAKE_CURRENT_SOURCE_DIR}/include/boost/config/auto_link.hpp "")
+      endif() 
