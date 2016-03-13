@@ -9,3 +9,5 @@ In the beginning project aimed only C++ project with Modules. So, the project sh
 General principles of CPPAN are listed below. (They can be violated by some projects, but they'are still working.)
 
 1. Use of [semantic versioning](http://semver.org).
+2. Zero-configure (zero-conf.) projects. Projects should contain their configurations in headers (relying on toolchain macros) or rely on CPPAN utilities (differerent checkers in configuration file) or have no config steps at all (header only projects). Still CPPAN provides inlining of user configuration steps, compiler flags etc.
+3. Dependencies: "All or Nothing" rule. Many projects have optional dependencies. In CPPAN they should list them and they'll be always included to the build or not included at all. So, no optional dependencies.
