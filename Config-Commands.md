@@ -1,4 +1,4 @@
-This page describes `cppan.yml` command file and its directives.
+This page describes `cppan.yml` command file and its directives. See working examples in this repository https://github.com/cppan/packages.
 
 ### files
 
