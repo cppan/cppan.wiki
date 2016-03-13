@@ -6,7 +6,7 @@ The idea comes from:
 
 In the beginning project aimed on C++ project with Modules only. So, the project should evolve by their release. But during development, CPPAN shows great capabilities of handling current C++98/C++11/C++14 projects and even some C libraries.
 
-General principles of CPPAN are listed below. (They can be violated by some projects, but they'are still working.)
+General principles of CPPAN are listed below.
 
 1. Source code only! You do not include your other stuff like tests, benchmarks, utilities etc. Only headers and sources (if any).
 1. [Semantic versioning](http://semver.org).
