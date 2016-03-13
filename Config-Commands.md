@@ -18,6 +18,14 @@ or just
 
     files: include/.*
 
+or 
+  
+    files: # from google.protobuf
+      - src/.*\.h
+      - src/google/protobuf/arena.cc
+      - src/google/protobuf/arenastring.cc
+      - src/google/protobuf/extension_set.cc 
+
 ### dependencies
 
 `dependencies` contains a list of all dependencies required by your project. Can be `private` and `public`. `public` are exported when you add you project to C++ Archive Network. `private` stays private and can be used by your project's tools and other stuff.
@@ -29,15 +37,15 @@ You can write:
 
     dependencies:
       public:
-        org.boost.filesystem
+        org.boost.filesystem: 1
       private:
-        pvt.cppan.demo.google.googletest.gtest
+        pvt.cppan.demo.google.googletest.gtest: master
 
 By default all deps are public.
 
     dependencies:
-        org.boost.filesystem # public
-        pvt.cppan.demo.google.googletest.gtest # public now
+        org.boost.filesystem: 1.60 # public
+        pvt.cppan.demo.google.googletest.gtest: master # public now
 
 ### include_directories
 
@@ -96,3 +104,32 @@ You can provide your custom build system insertions with these directives.
       endif() 
 
 Can be used in options too near with `definitions`.
+
+### root_project, projects
+
+Can be used when you're exporting more than one project from one repository. Inside `projects` you should describe all exported projects. Relative name of each should be specified after this. Inside each project, write usual command.
+
+    root_project: pvt.cppan.demo.google.googletest
+      projects:
+        gtest: # use relative name here - absolute will be pvt.cppan.demo.google.googletest.gtest
+          license: googletest/LICENSE
+          files:
+            - googletest/include/.*\.h
+            - googletest/src/.*
+        gmock: # use relative name here
+          # ...
+
+### package_dir
+
+Can be used to choose storage of downloaded packages. Could be `system`, `user`, `local`. Default is `user`. `system` requires root right when running cppan, deps will go to `/usr/share/cppan/packages`. `user` stores deps in `$HOME/.cppan/packages`. `local` will store deps in cppan/ in local dir.
+
+    package_dir: local
+
+You can selectively choose what deps should go to one of those locations.
+
+    dependencies:
+        org.boost.filesystem:
+            version: "*"
+            package_dir: local
+
+It is convenient when you want to apply your patches to some dependency.
