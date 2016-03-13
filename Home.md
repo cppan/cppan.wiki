@@ -11,3 +11,5 @@ C++ Archive Network or more shortly CPPAN.
 [Build Defines](https://github.com/cppan/cppan/wiki/Build-Defines)
 
 [Website](https://github.com/cppan/cppan/wiki/Website)
+
+[Demo Examples](https://github.com/cppan/cppan/wiki/Demo-examples)
