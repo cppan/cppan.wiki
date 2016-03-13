@@ -2,14 +2,14 @@ Welcome to the CPPAN wiki!
 
 C++ Archive Network or more shortly CPPAN.
 
-[Introduction](https://github.com/cppan/cppan/wiki/Introduction)
+[Introduction](https://github.com/cppan/cppan/wiki/Introduction) - idea, motivation
 
-[Get Started](https://github.com/cppan/cppan/wiki/Get-Started)
+[Get Started](https://github.com/cppan/cppan/wiki/Get-Started) - clients' steps
 
-[Config Commands](https://github.com/cppan/cppan/wiki/Config-Commands)
+[Config Commands](https://github.com/cppan/cppan/wiki/Config-Commands) - tuning your dependencies, prepare project to add to CPPAN
 
-[Build Defines](https://github.com/cppan/cppan/wiki/Build-Defines)
+[Build Defines](https://github.com/cppan/cppan/wiki/Build-Defines) - do not rely on it yet
 
-[Website](https://github.com/cppan/cppan/wiki/Website)
+[Website](https://github.com/cppan/cppan/wiki/Website) - describes adding to CPPAN site
 
-[Demo Examples](https://github.com/cppan/cppan/wiki/Demo-examples)
+[Demo Examples](https://github.com/cppan/cppan/wiki/Demo-examples) - demo projects available for you
