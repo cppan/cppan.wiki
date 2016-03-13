@@ -17,4 +17,6 @@ To start work with cppan install its client into the system. On all systems and 
         pvt.cppan.demo.boost.filesystem: "*"
         pvt.cppan.demo.boost.log: "*"
 
-`dependencies` directory tells the CPPAN which projects used by you project.
+`dependencies` directive tells the CPPAN which projects are used by your project. `*` means any latest fixed (not a branch) version. Textual name is a branch name (`master`). Versions can be `1.2.8` - exact version, `1.2` means `1.2.*` any version in 1.2 series, `1` means `1.*.*` and version in 1 series. When the new version is available it will be downloaded and replace your current one only in case if you use series versions. If you use strict fixed version, it won't be updated, so no surprices.
+
+
