@@ -4,7 +4,7 @@ C++ Archive Network or more shortly CPPAN.
 
 [Introduction](https://github.com/cppan/cppan/wiki/Introduction) - idea, motivation
 
-[Get Started](https://github.com/cppan/cppan/wiki/Get-Started) - clients' steps
+[Get Started](https://github.com/cppan/cppan/wiki/Get-Started) - running client
 
 [Config Commands](https://github.com/cppan/cppan/wiki/Config-Commands) - tuning your dependencies, prepare project to add to CPPAN
 
