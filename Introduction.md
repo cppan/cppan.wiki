@@ -8,7 +8,7 @@ In the beginning project aimed on C++ project with Modules only. So, the project
 
 General principles of CPPAN are listed below.
 
-1. Source code only! You do not include your other stuff like tests, benchmarks, utilities etc. Only headers and sources (if any).
+1. Source code only! You do not include your other stuff like tests, benchmarks, utilities etc. Only headers and sources (if any). On exception here: project's license file. Include it if you have one in the project tree.
 1. [Semantic versioning](http://semver.org).
 2. Zero-configure (zero-conf.) projects. Projects should contain their configurations in headers (relying on toolchain macros) or rely on CPPAN utilities (macros, different checkers in configuration file) or have no config steps at all (header only projects). Still CPPAN provides inlining of user configuration steps, compiler flags etc.
 3. All or Nothing rule for dependencies. Many projects have optional dependencies. In CPPAN they should list them and they'll be always included to the build or not included at all. So, no optional dependencies.
