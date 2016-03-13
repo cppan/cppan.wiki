@@ -38,4 +38,4 @@ You can create a permanent `cppan.yml` file in your repository or an archive, so
 
 You can add an organization is you are representing one. Then you can add admins (can create,remove projects) and users (can  add versions of their projects).
 
-Organizations will receive two root namespaces: `org` for projects with open source licensed and `com` for proprietary code. Private repositories probably will be introduced later.
+Organizations will receive two root namespaces: `org` for projects with open source licensed and `com` for proprietary code. Private repositories both for users and orgs probably will be introduced later.
