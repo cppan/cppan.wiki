@@ -14,7 +14,7 @@ General principles of CPPAN are listed below. (They can be violated by some proj
 
 Projects' naming
 
-Project names are like Modules from this C++ proposal http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4047.pdf. Words are delimeted by points `.`.
+Project names are like Modules from this C++ proposal http://open-std.org/JTC1/SC22/WG21/docs/papers/2016/p0143r1.pdf. Words are delimeted by points `.`.
 
 Root names are:
 
