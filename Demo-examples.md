@@ -12,3 +12,4 @@ See some notable libraries below. All are prefixed with `pvt.cppan.demo`. Many o
 1. image libs: png, gif, tiff, webp, leptonica
 1. sqlpp11 libs and connectors - https://cppan.org/search?q=sqlpp11
 1. libressl 2.3.2 - release version, but do not rely on it. Such libraries should be verified very good first. Maybe later an official version will come from its devs.
+1. range-v3 library
