@@ -11,8 +11,6 @@ To add your project to CPPAN you have to:
 1. Create project. It will be created under your account in `private` - `pvt` root namespace. E.g. `pvt.cppan.my_very_useful_library`.
 1. Add project version.
 
-You can add an organization is you are representing one. Then you can add admins (can create,remove projects) and users (can  add versions of their projects).
-
 Project version sources
 
 1. git repository
@@ -20,6 +18,10 @@ Project version sources
 3. local file (from your computer)
 
 You can add either fixed version (`1.2.8`) or a branch (`master`, `develop`). Branch is updatable. Version is not.
+
+When adding version from git, it tries to found a tag in form `prefixX.Y.Z` where `X.Y.Z` is version provided and `prefix` is custom prefix on your tags. For example, boost uses `boost-` prefix, some projects use `v` and some use empty prefix. You cannot change `X.Y.Z` delimiters. It's always a point. So, if you want to add your project, consider to change your tag naming schema for future. 
+
+When adding branch from git, it tries to found a branch with same name in the git repo.
 
 Types of projects:
 
@@ -31,3 +33,9 @@ Types of projects:
 You can specify custom content of `cppan.yml` on AddProjectVersion page. It helps if you're experimenting.
 
 You can create a permanent `cppan.yml` file in your repository or an archive, so it will be used as input.
+
+## Organizations
+
+You can add an organization is you are representing one. Then you can add admins (can create,remove projects) and users (can  add versions of their projects).
+
+Organizations will receive two root namespaces: `org` for projects with open source licensed and `com` for proprietary code. Private repositories probably will be introduced later.
