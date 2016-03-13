@@ -133,3 +133,15 @@ You can selectively choose what deps should go to one of those locations.
             package_dir: local
 
 It is convenient when you want to apply your patches to some dependency.
+
+###  check_function_exists, check_include_exists, check_type_size, check_symbol_exists, check_library_exists
+
+These use cmake facilities to provide a way of checking headers, symbols, functions etc. Cannot be under `projects` directive. Can be only under root. They will be gathered during `cppan` run, duplicates will be removed, so not duplicate work.
+
+    check_function_exists: # from libressl
+      - asprintf
+      - inet_pton
+      - reallocarray
+
+    check_include_exists:
+      - err.h
