@@ -38,5 +38,5 @@ CMake will try to link all deps into this target. To be more specific you can pr
     target_link_libraries(your_target org.boost.algorithm-1) # or
     target_link_libraries(your_target org.boost.algorithm) # or
 
-All these names are aliases to full name. So, when you have more that 1 version of library (which is really really bad!), you can specify correct version.
+All these names are aliases to full name. So, when you have more that 1 version of library (what is really really bad!), you can specify correct version.
 For custom build steps you may use executables by their shortest name.
