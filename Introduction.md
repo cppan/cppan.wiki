@@ -11,3 +11,13 @@ General principles of CPPAN are listed below. (They can be violated by some proj
 1. [Semantic versioning](http://semver.org).
 2. Zero-configure (zero-conf.) projects. Projects should contain their configurations in headers (relying on toolchain macros) or rely on CPPAN utilities (macros, different checkers in configuration file) or have no config steps at all (header only projects). Still CPPAN provides inlining of user configuration steps, compiler flags etc.
 3. All or Nothing rule for dependencies. Many projects have optional dependencies. In CPPAN they should list them and they'll be always included to the build or not included at all. So, no optional dependencies.
+
+Projects' naming
+
+Project names are like Modules from this C++ proposal http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4047.pdf. Words are delimeted by points `.`.
+
+Root names are:
+
+1. pvt - for users' projects. E.g. `pvt.egorpugin.some_lib`.
+2. org - for organization projects with open source licenses. E.g. `org.boost.algorithm`.
+3. com - for organization projects with commercial licenses. E.g. `com.some_org.some_proprietary_lib`.
