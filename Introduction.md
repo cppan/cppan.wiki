@@ -2,7 +2,7 @@ The idea comes from:
 
 1. Comprehensive Perl Archive Network (CPAN), CRAN (R-language), CTAN (TeX).
 2. Java packages and build systems (Maven).
-3. C++ Modules Proposals and presentations by Gabriel Dos Reis.
+3. C++ Modules proposals and presentations by Gabriel Dos Reis.
 
 In the beginning project aimed on C++ project with Modules only. So, the project should evolve by their release. But during development, CPPAN shows great capabilities of handling current C++98/C++11/C++14 projects and even some C libraries.
 
