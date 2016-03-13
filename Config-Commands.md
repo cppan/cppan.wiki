@@ -14,6 +14,10 @@ or
         - sqlite3ext.h
         - sqlite3.c
 
+or just
+
+    files: include/.*
+
 ### dependencies
 
 `dependencies` contains a list of all dependencies required by your project. Can be `private` and `public`. `public` are exported when you add you project to C++ Archive Network. `private` stays private and can be used by your project's tools and other stuff.
@@ -37,10 +41,24 @@ By default all deps are public.
 
 ### include_directories
 
-Include directories needed by your project and project users. You must always write `private` or `public` keywords. `private` include dirs available for your lib only. `public` available for your lib and its users.
+Include directories are needed by your project and project users. You must always write `private` or `public` keywords. `private` include dirs available for your lib only. `public` available for your lib and its users.
 
     include_directories: # boost.math example
       public:
         - include
       private:
         - src/tr1
+
+### license
+
+Include license file if you have it in the project tree.
+
+    license: LICENSE.txt
+
+### root_directory
+
+When adding version from remote file (archive) often there is a root dir inside the archive. You can use this directive to specify a path to be added to all relative files and dirs.
+
+    root_directory: sqlite-amalgamation-3110000 # sqlite3 example
+
+### 
