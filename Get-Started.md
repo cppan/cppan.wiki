@@ -40,3 +40,7 @@ CMake will try to link all deps into this target. To be more specific you can pr
 
 All these names are aliases to full name. So, when you have more that 1 version of library (what is really really bad!), you can specify correct version.
 For custom build steps you may use executables by their shortest name.
+
+Internally cppan generate a `CMakeLists.txt` file for dependency. It will use all files it found in the dependency dir.
+
+    file(GLOB_RECURSE src "*")
