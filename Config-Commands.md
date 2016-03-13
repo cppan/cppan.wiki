@@ -34,3 +34,13 @@ By default all deps are public.
     dependencies:
         org.boost.filesystem # public
         pvt.cppan.demo.google.googletest.gtest # public now
+
+### include_directories
+
+Include directories needed by your project and project users. You must always write `private` or `public` keywords. `private` include dirs available for your lib only. `public` available for your lib and its users.
+
+    include_directories: # boost.math example
+      public:
+        - include
+      private:
+        - src/tr1
