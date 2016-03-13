@@ -18,6 +18,10 @@ Project names are like Modules from this C++ proposal http://open-std.org/JTC1/S
 
 Root names are:
 
-1. pvt - for users' projects. E.g. `pvt.egorpugin.some_lib`.
+1. pvt - for users' projects. E.g. `pvt.cppan.some_lib`.
 2. org - for organization projects with open source licenses. E.g. `org.boost.algorithm`.
 3. com - for organization projects with commercial licenses. E.g. `com.some_org.some_proprietary_lib`.
+
+Project versions
+
+Each project will have its versions. Version can be a semver number `1.2.8` or a branch name `master`, `dev`. Branches always considered as unstable unless it is stated by maintainer. Branches can be updated to the latest commit. And fixed versions can not.
