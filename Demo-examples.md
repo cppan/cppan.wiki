@@ -1,4 +1,4 @@
-CPPAN provides demo versions of several projects.
+CPPAN provides demo (by demo we mean 'not official') versions of several projects.
 You can find them on https://cppan.org/projects/pvt.cppan.demo
 
 See some notable libraries below. All are prefixed with `pvt.cppan.demo`. Many of them were taken from master, so do not consider as stable!
