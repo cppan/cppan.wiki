@@ -10,7 +10,7 @@ C++ Archive Network or more shortly CPPAN.
 
 [Website](https://github.com/cppan/cppan/wiki/Website) - describes adding to CPPAN site
 
-[Demo Examples](https://github.com/cppan/cppan/wiki/Demo-examples) - demo projects available for you
+[Demo Examples](https://github.com/cppan/cppan/wiki/Demo-examples) - demo projects available to you
 
 
 
