@@ -12,6 +12,8 @@ C++ Archive Network or more shortly CPPAN.
 
 [Demo Examples](https://github.com/cppan/cppan/wiki/Demo-examples) - demo projects available to you
 
+[F.A.Q.](https://github.com/cppan/cppan/wiki/F.A.Q.)
+
 
 
 [Build Defines](https://github.com/cppan/cppan/wiki/Build-Defines) - TBD, not usable yet
