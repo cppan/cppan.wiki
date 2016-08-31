@@ -1,4 +1,4 @@
-CPPAN use [CMake](cmake.org) build system at the moment. Minimum required version is 3.0. Later other build systems can be added.
+CPPAN use [CMake](cmake.org) build system at the moment. Minimum required version is 3.2. Later other build systems can be added.
 
 We'll describe initial setup and usage based on this demo project https://github.com/cppan/demo_project.
 
