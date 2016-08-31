@@ -16,4 +16,4 @@ C++ Archive Network or more shortly CPPAN.
 
 
 
-[Build Defines](https://github.com/cppan/cppan/wiki/Build-Defines) - TBD, not usable yet
+[Build Defines](https://github.com/cppan/cppan/wiki/Build-Defines) - Preprocessor variables you can rely on
