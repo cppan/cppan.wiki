@@ -3,9 +3,9 @@ CPPAN uses [CMake](cmake.org) build system at the moment. Minimum required versi
 We'll describe initial setup and usage based on this demo project https://github.com/cppan/demo_project.
 
 To start work with cppan install its client into the system. On all systems and work can be done without root privileges.
-1. Create your project's initial structure, `CMakeLists.txt` file etc.
-2. Create `cppan.yml` file in the project's root directory.
-3. Open it and write dependencies on which your project depends.
+  1. Create your project's initial structure, `CMakeLists.txt` file etc.
+  2. Create `cppan.yml` file in the project's root directory.
+  3. Open it and write dependencies on which your project depends.
 
 `cppan.yml` files use YAML syntax which is very simple. Example of this file can be:
 
